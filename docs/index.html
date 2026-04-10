@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>東京旅遊景點 & 餐廳推薦</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+  <style>
+    body { background: #f8f9fa; font-family: 'Noto Sans TC', sans-serif; }
+    .hero { background: linear-gradient(135deg, #ff6b6b, #4ecdc4); color: white; padding: 60px 0; margin-bottom: 40px; }
+    .card { border: none; border-radius: 16px; box-shadow: 0 4px 20px rgba(0,0,0,0.08); transition: transform 0.3s; }
+    .card:hover { transform: translateY(-5px); }
+    .card-img-top { border-radius: 16px 16px 0 0; object-fit: cover; height: 200px; }
+    .badge-category { background: #4ecdc4; }
+    .section-title { color: #2d3436; font-weight: 700; margin-bottom: 30px; }
+    .empty-state { text-align: center; padding: 60px 20px; color: #636e72; }
+  </style>
+</head>
+<body>
+
+<!-- Hero Section -->
+<div class="hero text-center">
+  <div class="container">
+    <h1 class="display-4 fw-bold">🗼 東京旅遊推薦</h1>
+    <p class="lead">景點與餐廳口袋名單，輕鬆規劃你的東京之旅</p>
+  </div>
+</div>
+
+<div class="container">
+  <!-- Navigation Tabs -->
+  <ul class="nav nav-pills mb-4 justify-content-center" id="mainTab" role="tablist">
+    <li class="nav-item" role="presentation">
+      <button class="nav-link active" id="attractions-tab" data-bs-toggle="pill" data-bs-target="#attractions" type="button">🎯 景點推薦</button>
+    </li>
+    <li class="nav-item" role="presentation">
+      <button class="nav-link" id="restaurants-tab" data-bs-toggle="pill" data-bs-target="#restaurants" type="button">🍽️ 餐廳推薦</button>
+    </li>
+  </ul>
+
+  <!-- Tab Content -->
+  <div class="tab-content" id="mainTabContent">
+    
+    <!-- Attractions Tab -->
+    <div class="tab-pane fade show active" id="attractions" role="tabpanel">
+      <h2 class="section-title">📍 東京熱門景點</h2>
+      <div class="row g-4" id="attractions-list">
+        <!-- 目前尚無景點資料 -->
+        <div class="empty-state">
+          <div style="font-size: 48px; margin-bottom: 16px;">🗺️</div>
+          <h3>尚無景點資料</h3>
+          <p>爬蟲資料夾目前為空，請先執行爬蟲任務取得資料。</p>
+          <small class="text-muted">路徑：/tmp/tokyo-trip/crawl-content/attractions/</small>
+        </div>
+      </div>
+    </div>
+
+    <!-- Restaurants Tab -->
+    <div class="tab-pane fade" id="restaurants" role="tabpanel">
+      <h2 class="section-title">🍽️ 東京美食推薦</h2>
+      <div class="row g-4" id="restaurants-list">
+        <!-- 目前尚無餐廳資料 -->
+        <div class="empty-state">
+          <div style="font-size: 48px; margin-bottom: 16px;">🍜</div>
+          <h3>尚無餐廳資料</h3>
+          <p>爬蟲資料夾目前為空，請先執行爬蟲任務取得資料。</p>
+          <small class="text-muted">路徑：/tmp/tokyo-trip/crawl-content/restaurants/</small>
+        </div>
+      </div>
+    </div>
+
+  </div>
+</div>
+
+<!-- Footer -->
+<footer class="bg-dark text-white text-center py-4 mt-5">
+  <div class="container">
+    <p class="mb-0">東京旅遊網站 &copy; 2026 | 使用 ❤️ 與 Bootstrap 5 建構</p>
+  </div>
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
